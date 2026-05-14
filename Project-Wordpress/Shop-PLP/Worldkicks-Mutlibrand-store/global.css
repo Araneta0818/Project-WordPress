@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Common Style Variables */
+
+  /* Color */
+  --color-black: #000;
+  --color-blueviolet: #9810fa;
+  --color-crimson: #fb2c36;
+  --color-dimgray: #4a5565;
+  --color-gainsboro-100: #e5e7eb;
+  --color-gainsboro-200: #e6e6e6;
+  --color-gray-100: #1e2939;
+  --color-gray-200: #101828;
+  --color-gray-300: #0a0a0a;
+  --color-gray-400: #030213;
+  --color-gray-500: rgba(0, 0, 0, 0.1);
+  --color-gray-600: rgba(255, 255, 255, 0.9);
+  --color-lightgray: #d1d5dc;
+  --color-limegreen: #00c950;
+  --color-mediumslateblue-100: #155dfc;
+  --color-mediumslateblue-200: #1447e6;
+  --color-orangered-100: #ff6900;
+  --color-orangered-200: #f54900;
+  --color-royalblue: #2b7fff;
+  --color-silver: #b8bdc2;
+  --color-slategray-100: #717182;
+  --color-slategray-200: #6a7282;
+  --color-white: #fff;
+  --color-whitesmoke-100: #f3f4f6;
+  --color-whitesmoke-200: #f3f3f5;
+
+  /* Gap */
+  --gap-4: 4px;
+  --gap-8: 8px;
+  --gap-12: 12px;
+  --gap-16: 16px;
+  --gap-20: 20px;
+  --gap-24: 24px;
+  --gap-32: 32px;
+
+  /* Padding */
+  --padding-0: 0px;
+  --padding-01: 0;
+  --padding-1: 1px;
+  --padding-2: 2px;
+  --padding-4: 4px;
+  --padding-5: 5px;
+  --padding-6: 6px;
+  --padding-7: 7px;
+  --padding-8: 8px;
+  --padding-10: 10px;
+  --padding-12: 12px;
+  --padding-20: 20px;
+  --padding-23: 23px;
+  --padding-32: 32px;
+  --padding-63: 63px;
+
+  /* BorderRadius */
+  --br-4: 4px;
+  --br-8: 8px;
+  --br-10: 10px;
+
+  /* Font */
+  --font-inter: Inter;
+
+  /* FontSize */
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-18: 18px;
+  --fs-19: 19px;
+  --fs-24: 24px;
+
+  /* Borders */
+  --border-1: 1px solid var(--color-gray-500);
+  --border-2: 1px solid var(--color-lightgray);
+  --border-3: 1px solid var(--color-silver);
+
+  /* Shadows */
+  --shadow-drop: 0px 1px 3px var(--color-gray-500),
+    0px 1px 2px -1px var(--color-gray-500);
+  --shadow-drop-1: 0px 1px 2px rgba(0, 0, 0, 0.05);
+
+  /* WidthHeights */
+  --height-16: 16px;
+  --height-18: 18px;
+  --height-20: 20px;
+  --height-22: 22px;
+  --height-24: 24px;
+  --height-27: 27px;
+  --height-28: 28px;
+  --height-32: 32px;
+  --height-36: 36px;
+  --height-38: 38px;
+  --height-40: 40px;
+  --height-48: 48px;
+  --height-80: 80px;
+  --height-122: 122px;
+  --height-293_3: 293.3px;
+  --width-16: 16px;
+  --width-20: 20px;
+  --width-36: 36px;
+  --width-48: 48px;
+  --width-64: 64px;
+  --width-67: 67px;
+  --width-72: 72px;
+  --width-73: 73px;
+  --width-80: 80px;
+  --width-280: 280px;
+  --width-61_4: 61.4px;
+
+  /* LineHeights */
+  --lh-16: 16px;
+  --lh-20: 20px;
+  --lh-24: 24px;
+  --lh-26: 26px;
+  --lh-28: 28px;
+  --lh-32: 32px;
+  --lh-17_5: 17.5px;
+
+  /* LetterSpacings */
+  --ls-0_3: 0.3px;
+  --ls-0_35: 0.35px;
+
+  --left-0: 0px;
+  --top-0: 0px;
+}

@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Common Style Variables */
+
+  /* Color */
+  --color-antiquewhite: #e0decf;
+  --color-black: #000;
+  --color-darkslateblue: #2c5eb7;
+  --color-darkslategray: #333;
+  --color-orangered: rgba(255, 97, 29, 0.67);
+  --color-silver: #c7c4b5;
+  --color-white: #fff;
+
+  /* Gap */
+  --gap-20: 20px;
+  --gap-22: 22px;
+
+  /* Padding */
+  --padding-0: 0px;
+  --padding-6: 6px;
+  --padding-15: 15px;
+  --padding-18: 18px;
+  --padding-36: 36px;
+
+  /* BorderRadius */
+  --br-6: 6px;
+  --br-10: 10px;
+  --br-20: 20px;
+
+  /* Font */
+  --font-lexend: Lexend;
+  --font-port-lligat-sans: Port Lligat Sans;
+  --font-sans-serif-collection: Sans Serif Collection;
+
+  /* FontSize */
+  --fs-16: 16px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-60: 60px;
+
+  /* Shadows */
+  --text-shadow-1: 0.5px 0 0 var(--color-white), 0 0.5px 0 var(--color-white),
+    -0.5px 0 0 var(--color-white), 0 -0.5px 0 var(--color-white);
+
+  /* WidthHeights */
+  --height-60: 60px;
+  --width-32: 32px;
+
+  /* LineHeights */
+  --lh-16: 16px;
+
+  /* LetterSpacings */
+  --ls--0_05: -0.05;
+}
